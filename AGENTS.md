@@ -8,7 +8,7 @@ macOS dotfiles for `natsustan/dotfiles`. Configs are deployed via manual symlink
 
 ## Structure
 
-- `config/` — XDG-style configs: `fish/`, `zsh/`, `tmux/`, `nvim/`, `ghostty/`, `kitty/`, `starship/`, `mise/`, `cursor/`, `zed/`
+- `config/` — XDG-style configs: `fish/`, `zsh/`, `tmux/`, `nvim/`, `ghostty/`, `kitty/`, `rex/`, `starship/`, `mise/`, `cursor/`, `zed/`
 - `git/` — gitconfig and global gitignore
 - `hammerspoon/` — macOS automation (Spoons: Vifari, DoubleQToQuit, AppAutoQuits, etc.)
 - `rime/` — Chinese input method engine configs (ice schema)

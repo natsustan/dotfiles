@@ -76,6 +76,12 @@ ln -s ~/dotfiles/config/ghostty ~/.config/ghostty
 ln -s ~/dotfiles/config/ghostty/config ~/Library/Application\ Support/com.mitchellh.ghostty/config
 ```
 
+### Rex
+
+```
+ln -s ~/dotfiles/config/rex ~/.config/rex
+```
+
 ### Cursor
 
 ```
