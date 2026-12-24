@@ -105,11 +105,16 @@ ln -s ~/dotfiles/config/warp/keybindings.yaml ~/.warp/keybindings.yaml
 ### Agents
 
 ```
-mkdir -p ~/.config/amp ~/.pi/agent
+mkdir -p ~/.config/amp ~/.pi/agent ~/.claude ~/.gemini/config ~/.codex
 
 ln -sf ~/dotfiles/agents/AGENTS.md ~/.config/amp/AGENTS.md
 ln -sf ~/dotfiles/agents/AGENTS.md ~/.pi/agent/AGENTS.md
+ln -sf ~/dotfiles/agents/AGENTS.md ~/.claude/CLAUDE.md
+ln -sf ~/dotfiles/agents/AGENTS.md ~/.gemini/config/AGENTS.md
+ln -sf ~/dotfiles/agents/AGENTS.md ~/.codex/AGENTS.md
 ```
+
+`bin/agent-build-guard.py` 是 Claude Code 和 agy 共用的 `PreToolUse` hook，拦截把 DerivedData 建在临时目录的 `xcodebuild` 和 `simctl shutdown all`。Claude Code 在 `~/.claude/settings.json` 里以 `Bash` 为 matcher 接入，agy 在 `~/.gemini/config/hooks.json` 里以 `run_command` 接入。
 
 ### Others
 
